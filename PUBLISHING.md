@@ -15,7 +15,7 @@ Offline validation does not depend on any of this.
 | Deployment approval | `github-pages` environment, deployable from `main` only; required reviewers not yet configured |
 | Validator pin | `VALIDATOR_REPOSITORY=zijianwang90/running_overlay`, `VALIDATOR_REF=bee1353bb1793aae5cd3651fe16001f32e3508f6` |
 | Threshold for moving large artifacts to versioned release assets | Pending; M1 serves all files from Pages |
-| Staging publish | Synthetic examples; see the latest Publish catalog run |
+| Staging publish | Done 2026-12-13 with the synthetic examples: hosted index byte-identical to a local build (`sha256:5b3799f0…`), all 12 hosted files match their recorded hashes, rebuild against the live index reports 2 unchanged. Pull request validation has not run yet |
 
 ## Rebuild and compare
 
